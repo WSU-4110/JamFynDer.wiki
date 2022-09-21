@@ -43,19 +43,14 @@ After download, go ahead and sign in with your existing Hamachi Credentials
 
 Afterwards the application should access you to either join or create a network. Go ahead and select **Join Network**
 
-<img width="454" alt="Screen_Shot_2022-09-20_at_9 06 21_PM" src="https://user-images.githubusercontent.com/54013870/191393069-e12bb4b2-2843-4298-bb5b-49d9df21699b.png">
-
-
-
-
 Use the following Credentials to sign in
  
-
 | Network Sign in |  |
 | --- | --- |
 | Network ID: | WayneStute |
 | Password: | Aaroniscool |
 
+<img width="454" alt="Screen_Shot_2022-09-20_at_9 06 21_PM" src="https://user-images.githubusercontent.com/54013870/191393069-e12bb4b2-2843-4298-bb5b-49d9df21699b.png">
 
 
 After clicking **Join**, you will should be connected to the VPN Network
