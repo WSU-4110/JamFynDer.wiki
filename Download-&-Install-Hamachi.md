@@ -62,9 +62,9 @@ After clicking **Join**, you will should be connected to the VPN Network
 
 Click the power button if it says **Offline**, it may take a minute or two to get to the online status
 
-<img width="454" alt="Screen_Shot_2022-09-20_at_9 09 12_PM" src="https://user-images.githubusercontent.com/54013870/191393068-d5f594e3-8b3a-4807-bcfe-aa1c403ad27c.png">
+<img width="454" alt="Screen_Shot_2022-09-20_at_9 09 12_PM" src="https://user-images.githubusercontent.com/54013870/191393068-d5f594e3-8b3a-4807-bcfe-aa1c403ad27c.png"> <img width="454" alt="Screen_Shot_2022-09-20_at_9 10 09_PM" src="https://user-images.githubusercontent.com/54013870/191393070-05db5110-74b8-445c-b447-beabdf80251d.png">
 
-<img width="454" alt="Screen_Shot_2022-09-20_at_9 10 09_PM" src="https://user-images.githubusercontent.com/54013870/191393070-05db5110-74b8-445c-b447-beabdf80251d.png">
+
 
 
 
