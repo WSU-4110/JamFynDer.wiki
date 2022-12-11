@@ -14,4 +14,4 @@ Technology Stack:
 * Node.js
 * React
 * Express.js
-* CSS
+* HTML/CSS
