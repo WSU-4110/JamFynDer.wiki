@@ -1,13 +1,12 @@
 # Meeting details
-## Meeting time: 142 minutes
+## Meeting time: 75 minutes
 
 ### What we discussed:
-* Sprint 2 objectives
-* Decided to make project a web application instead of mobile
-* Implement components by team members
+* Sprint 2 objectives updates
+* Good progress being by team members regarding assigned components
 
 ### Goals for next meeting:
-* Make sure progress is being made 
+* Sprint 2 features should be near completion 
 
 ### Any setbacks:
 * No setbacks
