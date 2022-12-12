@@ -8,8 +8,7 @@
 
 ### Goals for next meeting:
 * Be fully prepared for next sprint presentation
-* Make sure all tasks required by team members are completed
-* Get the program registered on Spotify in order to use the API 
+* Make sure all tasks required by team members are completed 
 
 ### Any setbacks:
 * Lecture midterm next week that we must account for
