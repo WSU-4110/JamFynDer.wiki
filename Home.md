@@ -16,9 +16,6 @@ Technology Stack:
 * Express.js
 * HTML/CSS
 
-Product Backlog:
-* https://github.com/orgs/WSU-4110/projects/6
-
 Project Backlog:
 * [Link to project backlog](https://github.com/orgs/WSU-4110/projects/6)
 
