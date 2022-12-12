@@ -1,5 +1,5 @@
 # Meeting details
-## Meeting time: 69 minutes
+## Meeting time: 94 minutes
 
 ### What we discussed:
 * Sprint 2 objectives just about completed
