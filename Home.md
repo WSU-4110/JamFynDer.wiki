@@ -21,5 +21,10 @@ Project Backlog:
 
 Software Design:
 * BEHAVIORAL DESIGN - chain of responsibility
+* passing a request along a chain of handlers, in this case the handlers are the api calls and business logic within the chained .then() methods
+* need to give the spotifyApi instance the access token to run further API calls
+* populate system dictionary with song uris
+* when responsibility is given to api, we need to wait for a request which is why we use the settime() method to give the api time to respond
+* communication occurring between system data structures as well as the spotify api responses
 
 
