@@ -16,8 +16,8 @@ Technology Stack:
 * Express.js
 * HTML/CSS
 
-Project Backlog:
-* [Link to project backlog](https://github.com/orgs/WSU-4110/projects/6)
+Product Backlog:
+* [Link to product backlog](https://github.com/orgs/WSU-4110/projects/6)
 
 Software Design:
 * BEHAVIORAL DESIGN - chain of responsibility
