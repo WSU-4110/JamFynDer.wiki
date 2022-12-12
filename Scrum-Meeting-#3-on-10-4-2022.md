@@ -1,14 +1,14 @@
 # Meeting details
-## Meeting time: 127 minutes
+## Meeting time: 85 minutes
 
 ### What we discussed:
-* Get a simple start up UI running ASAP
-* Confirmed as a group that we will use Spotify API to run the program 
-* Like/Dislike button features will be implemented
+* Finished Mock UI for sprint presentation
+* Must register our application into Spotify for API call
+* Possibility of using express server
 
 ### Goals for next meeting:
-* Have a mock UI in place
-* Team members get a better understanding of API calls 
+* Be fully prepared for next sprint presentation
+* Get the program registered on Spotify in order to use the API 
 
 ### Any setbacks:
-* Other than lectures, there are no setbacks at this time
+* Lecture midterm next week that we must account for
