@@ -1,5 +1,5 @@
 # Meeting details
-## Meeting time: 85 minutes
+## Meeting time: 74 minutes
 
 ### What we discussed:
 * Final completions for the first sprint
